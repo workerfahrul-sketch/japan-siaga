@@ -1,0 +1,25 @@
+{
+  "name": "geosiaga-ews-japan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "test": "tsx test/logic.test.ts"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "nuxt": "^3.15.0",
+    "vue": "^3.5.13",
+    "three": "0.128.0",
+    "lenis": "1.1.20",
+    "lucide-vue-next": "^0.469.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
