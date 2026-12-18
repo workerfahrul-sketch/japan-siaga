@@ -15,6 +15,8 @@ export default defineNuxtConfig({
     '/api/**': { headers: { 'cache-control': 'no-store' } },
   },
   nitro: { compressPublicAssets: true },
+  // Port berbeda dari frontend Desa Japan yang memakai 3000.
+  devServer: { port: Number(process.env.NUXT_PORT ?? 3001) },
 
   app: {
     pageTransition: { name: 'page', mode: 'out-in' },
@@ -56,6 +58,8 @@ export default defineNuxtConfig({
     },
   },
   runtimeConfig: {
+    // URL privat backend bersama; dipakai oleh endpoint server Nuxt sebagai proxy.
+    ewsApiUrl: process.env.NUXT_EWS_API_URL || '',
     // 'demo' = Open-Meteo + BMKG + simulator. 'live' = data dari alat tim electrical.
     dataMode: 'demo',
     stationId: 'japan-01',

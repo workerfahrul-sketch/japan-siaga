@@ -180,3 +180,10 @@ server/utils/simulator.ts    skenario simulasi
 server/utils/status.ts       ambang batas dan level
 test/logic.test.ts           pengujian
 ```
+
+
+## Backend bersama Desa Japan
+
+Frontend GeoSiaga tetap aplikasi Nuxt terpisah (port lokal 3001). Untuk memakai API EWS pada backend bersama, isi `NUXT_EWS_API_URL` di `.env` GeoSiaga dengan alamat backend API Desa Japan (lokal: `http://localhost:4000`). Endpoint `/api/monitoring` di Nuxt menjadi proxy server-side, sehingga browser tidak menerima token sensor atau token bot.
+
+Polling API sensor, status EWS, dan notifikasi Telegram dikonfigurasi di `.env` backend Desa Japan melalui variabel `EWS_*`; lihat `.env.example` pada root project Desa Japan. Mode demo lokal GeoSiaga tetap tersedia bila `NUXT_EWS_API_URL` dikosongkan. Saluran WhatsApp disiapkan sebagai adapter webhook dan perlu disesuaikan dengan penyedia yang dipilih.
