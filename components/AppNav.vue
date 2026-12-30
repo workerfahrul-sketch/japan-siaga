@@ -9,7 +9,6 @@ const open = ref(false)
 // Tutup menu HP setiap pindah halaman.
 watch(() => route.fullPath, () => (open.value = false))
 
-// Link ke bagian di landing. Dari halaman lain: pindah dulu ke "/", lalu LongsorScene yang menggulir.
 async function jump(hash: string) {
   open.value = false
   if (route.path !== '/') {
@@ -27,9 +26,9 @@ async function jump(hash: string) {
 <template>
   <header class="nav" :class="{ 'nav--open': open }">
     <div class="nav__in">
-      <NuxtLink to="/" class="nav__logo" aria-label="GeoSiaga, beranda">
+      <NuxtLink to="/" class="nav__logo" aria-label="Japan Tangguh Bencana, beranda">
         <img class="brand-img" src="/favicon.svg" alt="" width="32" height="32" />
-        <span>GeoSiaga</span>
+        <span>Japan Tangguh Bencana</span>
       </NuxtLink>
 
       <button class="nav__toggle" type="button" :aria-expanded="open" aria-controls="nav-links" aria-label="Buka menu" @click="open = !open">

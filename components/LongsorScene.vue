@@ -126,7 +126,7 @@ onBeforeUnmount(() => {
     <div class="lg-intro" aria-hidden="true">
       <div class="lg-intro__in">
         <img class="lg-intro__mark" src="/favicon.svg" alt="" width="56" height="56" />
-        <b>GeoSiaga</b>
+        <b>Japan Tangguh Bencana</b>
         <span>Menyiapkan simulasi 3D…</span>
         <em></em>
       </div>

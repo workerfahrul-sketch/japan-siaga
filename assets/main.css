@@ -129,6 +129,7 @@ button { font: inherit; }
 .side__link .ic { width: 18px; height: 18px; }
 .side__link:hover { background: var(--bg-2); color: var(--tx); }
 .side__link.is-active { background: var(--acc); color: var(--acc-ink); font-weight: 600; }
+.side__telegram { width: 100%; justify-content: flex-start; }
 .side__foot { margin-top: auto; padding: 14px; border-radius: var(--rad); background: var(--lv-bg); border: 1px solid rgba(255, 255, 255, 0.08); }
 .side__foot span { display: block; font-size: var(--fs-xs); color: rgba(255, 255, 255, 0.7); }
 .side__foot b { display: block; margin-top: 2px; font-family: var(--font-display); font-size: var(--fs-xl); letter-spacing: -0.02em; }

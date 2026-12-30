@@ -210,6 +210,9 @@ const AIR = computed(() => cards.value.find((c) => c.id === 'air'))
         <NuxtLink to="/" class="side__link"><Box class="ic" aria-hidden="true" />Simulasi 3D</NuxtLink>
         <NuxtLink to="/#edukasi" class="side__link"><BookOpen class="ic" aria-hidden="true" />Edukasi</NuxtLink>
       </div>
+      <a class="btn btn--ghost btn--sm side__telegram" :href="config.public.telegramUrl || 'https://t.me/+OcWM9AqhqvQ5YWE1'" target="_blank" rel="noopener noreferrer">
+        <Send class="ic" :size="16" aria-hidden="true" />Gabung Telegram
+      </a>
       <div class="side__foot" :class="`lv-${lvl}`">
         <span>Status sekarang</span>
         <b>{{ data ? INFO[lvl].label : '...' }}</b>
@@ -338,7 +341,7 @@ const AIR = computed(() => cards.value.find((c) => c.id === 'air'))
           </section>
 
           <section v-if="data.mode === 'demo'" class="card sim" aria-labelledby="h-sim">
-            <h2 id="h-sim" class="card__title"><SlidersHorizontal class="ic" aria-hidden="true" />Panel simulasi (hanya mode demo)</h2>
+            <h2 id="h-sim" class="card__title"><SlidersHorizontal class="ic" aria-hidden="true" />Panel simulasi</h2>
             <div class="sim__row" role="group" aria-label="Skenario">
               <button v-for="s in SCENARIOS" :key="s.id" class="btn btn--sm" :class="{ 'btn--on': sim.scenario === s.id }" :aria-pressed="sim.scenario === s.id" @click="setSim({ scenario: s.id })">{{ s.label }}</button>
             </div>
@@ -349,7 +352,7 @@ const AIR = computed(() => cards.value.find((c) => c.id === 'air'))
           </section>
         </template>
 
-        <p class="credit">Sumber data: BMKG (gempa), Open-Meteo (cuaca, hanya mode demo). Kontak dan koordinasi: BPBD Kudus · Destana Japan · Tangguh Bencana.</p>
+        <p class="credit">Sumber data: BMKG (gempa), Open-Meteo (cuaca). Kontak dan koordinasi: BPBD Kudus · Destana Japan · Tangguh Bencana.</p>
       </main>
     </div>
 

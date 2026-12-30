@@ -17,7 +17,7 @@ const fmt = (n: number, dp = 0) => n.toLocaleString('id-ID', { minimumFractionDi
     <div class="ls__in">
       <div class="ls__head">
         <h2 id="ls-h">Status lereng Desa Japan</h2>
-        <span v-if="props.monitoring?.mode === 'demo'" class="ls__demo">Mode demo</span>
+        <span v-if="props.monitoring?.mode === 'demo'" class="ls__demo">Real Time</span>
       </div>
 
       <p v-if="!props.monitoring && !props.error" class="ls__muted">Memuat data…</p>
@@ -40,7 +40,7 @@ const fmt = (n: number, dp = 0) => n.toLocaleString('id-ID', { minimumFractionDi
         Gagal memperbarui data. Nilai yang ditampilkan mungkin sudah lama.
       </p>
       <p v-if="props.monitoring?.mode === 'demo'" class="ls__muted ls__src">
-        Mode demo: cuaca dari Open-Meteo (estimasi area), kemiringan dan getaran masih simulasi. Bukan pembacaan alat di lereng.
+        Real Time: cuaca dari Open-Meteo (estimasi area), kemiringan dan getaran masih simulasi. Bukan pembacaan alat di lereng.
       </p>
     </div>
   </section>

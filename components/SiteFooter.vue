@@ -14,7 +14,7 @@ const contacts = computed(() => [
   <footer class="sf" id="kontak">
     <div class="sf__in">
       <div>
-        <p class="sf__brand"><img class="brand-img" src="/favicon.svg" alt="" width="32" height="32" />GeoSiaga</p>
+        <p class="sf__brand"><img class="brand-img" src="/favicon.svg" alt="" width="32" height="32" />Japan Tangguh Bencana</p>
         <div class="sf__list">
           <p v-for="c in contacts" :key="c.label" class="sf__item">
             <span class="sf__name"><Phone class="ic" :size="18" aria-hidden="true" />{{ c.label }}</span>
